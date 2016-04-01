@@ -16,7 +16,7 @@
 * [Team5] 
 * [Team6]
 * [Team7] 
-* [Team8] 
+* [Team8] (https://github.com/Fo-cus-On/Focus-On/wiki)
 * [Team9] 
 * [Team10]
 * [Team11] 
