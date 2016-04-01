@@ -20,9 +20,6 @@
 * [Team9] (https://github.com/we-are-family/sunflower/wiki)
 * [Team10]
 * [Team11] (https://github.com/cztflove/abroadLand.wiki.git)
-* [Team12]
-* [Team13]
-* [Team14]
 
 ## Documents
 
