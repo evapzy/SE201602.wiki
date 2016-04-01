@@ -9,7 +9,7 @@
 
 ## Students' Projects
 
-* [Team1] (https://github.com/PlantLea/PlantLeague/wiki)
+* [Team1] 
 * [Team2] (https://github.com/WXYLL/SEProject/wiki)
 * [Team3] (https://github.com/fariashen/campus-express/wiki)
 * [Team4] 
