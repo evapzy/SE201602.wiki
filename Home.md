@@ -14,7 +14,7 @@
 * [Team3] (https://github.com/fariashen/campus-express/wiki)
 * [Team4] (https://github.com/MJarvan/the-light-of-gdufe-app/wiki)
 * [Team5] (https://github.com/Hello-worid123/RPG_Unity_Progress/wiki)
-* [Team6]
+* [Team6] (https://github.com/GDUFE322/Study-assistant/wiki)
 * [Team7] (https://github.com/HUOFFF/GoDai/wiki)
 * [Team8] (https://github.com/Fo-cus-On/Focus-On/wiki)
 * [Team9] (https://github.com/we-are-family/sunflower/wiki)
