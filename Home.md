@@ -18,7 +18,7 @@
 * [Team7] (https://github.com/HUOFFF/GoDai/wiki)
 * [Team8] (https://github.com/Fo-cus-On/Focus-On/wiki)
 * [Team9] (https://github.com/we-are-family/sunflower/wiki)
-* [Team10]
+* [Team10] (https://github.com/lululul/Sapientia)
 * [Team11] (https://github.com/cztflove/abroadLand.wiki.git)
 
 ## Documents
