@@ -11,7 +11,7 @@
 
 * [Team1] (https://github.com/PlantLea/PlantLeague/wiki)
 * [Team2] (https://github.com/WXYLL/SEProject/wiki)
-* [Team3] 
+* [Team3] (https://github.com/fariashen/campus-express/wiki)
 * [Team4] 
 * [Team5] (https://github.com/Hello-worid123/RPG_Unity_Progress/wiki)
 * [Team6]
