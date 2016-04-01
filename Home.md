@@ -15,7 +15,7 @@
 * [Team4] 
 * [Team5] (https://github.com/Hello-worid123/RPG_Unity_Progress/wiki)
 * [Team6]
-* [Team7] 
+* [Team7] (https://github.com/HUOFFF/GoDai/wiki)
 * [Team8] (https://github.com/Fo-cus-On/Focus-On/wiki)
 * [Team9] 
 * [Team10]
