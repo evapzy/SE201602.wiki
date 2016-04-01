@@ -9,7 +9,7 @@
 
 ## Students' Projects
 
-* [Team1] 
+* [Team1] (https://github.com/PlantLea/PlantLeague/wiki)
 * [Team2] 
 * [Team3] 
 * [Team4] 
